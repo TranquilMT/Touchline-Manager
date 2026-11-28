@@ -1,10 +1,20 @@
 # Touchline 8 — Football Manager
 
-**Beta · 0.13.0 · build 15**
+**Android preview · 0.24.0 · build 38**
 
 Build your club from the touchline: choose the team, handle matchday decisions, develop players, negotiate deals and manage the club's finances.
 
 [Download the latest release](https://github.com/TranquilMT/Touchline-Manager/releases/latest)
+
+## What’s new in 0.24.0
+
+- **Off-ball tactics** apply to the live pitch. Wide play sends the ball-side fullback on an overlap, forwards hold their runs until the pass, and high and deep lines change defensive depth.
+- **Defensive tracking and recovery** follow nearby runners and react when an attacker gets goal-side.
+- **Finishing and saves** account for shooting angle, body movement, pressure, keeper position, reach and visibility. Parries, defender blocks and woodwork can all create live second balls.
+- **Replay consistency** comes from the same recorded ball path and keeper movement. Commentary and match stats use the resolved shot event.
+- **Officiating and injuries** include VAR, pass-time offside lines, card and send-off sequences, injury types and recovery estimates. Free kicks offer four plans and three wall instructions.
+
+The release includes the signed Android preview, the complete source archive and SHA-256 checksums. Use the named source archive for the full project. Android installation uses the existing preview app ID and signer.
 
 ## What can you do in the game?
 
