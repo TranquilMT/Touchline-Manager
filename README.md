@@ -1,10 +1,25 @@
 # Touchline 8 — Football Manager
 
-**Android preview · 0.24.0 · build 38**
+**Android preview · 0.27.0 · build 41**
 
 Build your club from the touchline: choose the team, handle matchday decisions, develop players, negotiate deals and manage the club's finances.
 
 [Download the latest release](https://github.com/TranquilMT/Touchline-Manager/releases/latest)
+
+## 0.27.0 — Match scoring balance
+
+- Quick simulation places keepers in the goal channel and shifts their starting position with the shooter’s angle.
+- Balanced, accurate finishers can aim wider. Rushed or off-balance strikes target more central areas, giving a well-positioned goalkeeper a better chance.
+- Kick-offs after goals put players back in their own half before play resumes. Both teams’ lineups, fitness and positional strengths inform simulated possession, and attacking instructions only affect the managed club.
+- Includes the 0.26.0 matchday redesign, 2D default, sharper Estella 3D broadcast, rain splashes and player rating calibration. Manchester United starts Senne Lammens at 84 with Karl Darlow at 75.
+
+## 0.26.0 — Matchday and squad ratings
+
+- Mobile matchday uses one scoreboard and Pitch, Team, Stats and Feed sections. Play, speed and simulation remain accessible across sections.
+- The tactical 2D pitch is the default. Estella offers a sideline broadcast camera, a closer shot view and up to 2× device-pixel rendering with MSAA.
+- Rain appears as small splashes over the pitch. Replay, half-time talks, substitutions, tactics and interactive kicks remain accessible.
+- United starts Senne Lammens at 84. Karl Darlow is rated 75 and becomes the first backup when both are fit. Appearance-based calibration changes 1,792 estimated ratings across the 5,169-player database. Historical statistics remain the source snapshot and missing totals stay unknown.
+- Live shot selection, goalkeeper reach and fatigue use the v0.25.0 match AI logic. The fast simulation creates fewer repeated chances.
 
 ## What’s new in 0.24.0
 
